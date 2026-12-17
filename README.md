@@ -17,7 +17,8 @@ How does the spike protein of the original SARS-CoV-2 virus differ from the Delt
 - Compared the four spike proteins using a multiple sequence alignment in EMBL-EBI Clustal Omega
 
 ## Results
-- Reference genome length: [29,903] bases; GC content: [37.97%]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/552a7985-a59a-4f73-b59b-64f8311e48a6" />
+
 - Spike protein lengths: Reference 1,273, Delta 1,271, BA.1 1,270 and BA.5 1,270 amino acids. The variants are shorter than the reference because of deletions.
 - Differences seen in the first blocks of the alignment:
   - Delta: T19R
